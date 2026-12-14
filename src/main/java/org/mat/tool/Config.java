@@ -49,7 +49,7 @@ public class Config {
         String key = dotenv.get("DEFAULT_MODEL", "FLASH3");
         GeminiModel model = GeminiModel.from(key);
 
-        return model != null ? model : GeminiModel.FLASH3;
+        return model != null ? model : GeminiModel.HYDRO;
     }
 
     public static String getPersonaPath() {

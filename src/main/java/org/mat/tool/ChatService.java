@@ -331,6 +331,8 @@ public class ChatService {
     private boolean checkSearchQuota(long sessionId, String modelId, String today, String thisMonth) {
         if (!db.isToolEnabled(sessionId, Tools.SEARCH)) return false;
 
+        // TODO update models
+        /*
         if (modelId.startsWith("gemini-3")) {
             // Gemini 3 계열: 통합 월간 5k 쿼리
             int monthUsage = db.getGoogleSearchCount(thisMonth, "gemini-3%");
@@ -347,6 +349,7 @@ public class ChatService {
             if (dailyUsage < 1450) return true;
             logger.warn("Gemini 2 Flash 통합 일간 검색 한도 초과");
         }
+         */
         return false;
     }
 
